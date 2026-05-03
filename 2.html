@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LunaDev — Premium Carousel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header -->
+  <header>
+    <div class="logo">luna<span>dev</span></div>
+    <nav>
+      <a href="#">Sweet Legacy</a>
+      <a href="#">Traditional</a>
+      <a href="#">info</a>
+    </nav>
+  </header>
+
+  <!-- caraousel -->
+  <div class="caraousel">
+    <div class="list">
+
+     <!-- ITEM 1 -->
+<div class="item">
+  <img src="images/1.3.png" alt="a">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">dal roti</div>
+    <div class="des">Golden spirals of joy, made fresh in desi ghee and dipped in sugar syrup.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+<!-- ITEM 2 -->
+<div class="item">
+  <img src="images/03.png" alt="b">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">GULAB JAMUN</div>
+    <div class="des">Soft golden dumplings soaked in fragrant rose syrup, melting with every bite.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+<!-- ITEM 3 -->
+<div class="item">
+  <img src="images/04.png" alt="c">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">GHEWAR</div>
+    <div class="des">Delicate honeycomb discs soaked in syrup, topped with rich layers of rabri.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+<!-- ITEM 4 -->
+<div class="item">
+  <img src="images/05.png" alt="d">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">RABRI</div>
+    <div class="des">Slow-cooked creamy milk dessert layered with richness and subtle sweetness.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+<!-- ITEM 5 -->
+<div class="item">
+  <img src="images/06.png" alt="e">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">MALPUA</div>
+    <div class="des">Golden fried pancakes soaked in syrup, soft inside with crisp edges.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+<!-- ITEM 6 -->
+<div class="item">
+  <img src="images/07.png" alt="f">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">BALUSHAHI</div>
+    <div class="des">Flaky deep-fried delight glazed with sugar, crisp outside and soft within.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+<!-- ITEM 7 -->
+<div class="item">
+  <img src="images/08.png" alt="g">
+  <div class="intro">
+    <div class="title">DESIGNER SLIDER</div>
+    <div class="topic">KAJU KATLI</div>
+    <div class="des">Smooth cashew delicacy with a rich melt-in-mouth texture and silver finish.</div>
+    <button class="seeMore">SEE MORE &#8599;</button>
+  </div>
+</div>
+
+    </div>
+
+    <div class="arrows">
+      <button id="prev">&lt;</button>
+      <button id="back">go back &#8592;</button>
+      <button id="next">&gt;</button>
+    </div>
+  </div>
+
+  <!-- BOTTOM GLASS BAR -->
+  <section class="features-bar">
+    <div class="feature"><span class="f-ico">🍲</span><div><p class="f-title">Authentic Recipes</p><p class="f-sub">Time-honored craft</p></div></div>
+    <div class="feature"><span class="f-ico">🌾</span><div><p class="f-title">Locally Sourced</p><p class="f-sub">Farm-fresh roots</p></div></div>
+    <div class="feature"><span class="f-ico">❤️</span><div><p class="f-title">Full of Love</p><p class="f-sub">Made with care</p></div></div>
+    <div class="feature"><span class="f-ico">🎭</span><div><p class="f-title">Culture on a Plate</p><p class="f-sub">Heritage flavors</p></div></div>
+    <div class="feature"><span class="f-ico">✨</span><div><p class="f-title">Unique Flavors</p><p class="f-sub">Unforgettable taste</p></div></div>
+  </section>
+
+  <!-- =========================================================
+       DETAIL PAGE OVERLAY (integrated from ZIP UI)
+       ========================================================= -->
+  <div class="detail-overlay" id="detailOverlay" aria-hidden="true">
+    <div class="detail-bg" style="background-image:url('images/jalebi-main.jpg')"></div>
+    <div class="detail-bg-tint"></div>
+
+    <div class="detail-shell">
+
+      <!-- side arrows -->
+      <button class="detail-side prev" id="detailPrev" aria-label="Previous">&#8249; </button>
+      <button class="detail-side next is-gold" id="detailNext" aria-label="Next">&#8250;</button>
+
+      <!-- main card -->
+      <div class="detail-card">
+        <!-- LEFT -->
+        <div class="dc-left">
+          <img id="dcMainImg" src="images/jalebi-main.jpg" alt="Jalebi" class="dc-main-img">
+          <div class="dc-img-shade"></div>
+
+          <button class="dc-back" aria-label="Back">&#8592;</button>
+
+          <div class="dc-thumbs" id="dcThumbs">
+            <button class="dc-thumb is-active" data-src="images/jalebi-main.jpg"><img src="images/jalebi-main.jpg" alt=""></button>
+            <button class="dc-thumb" data-src="images/jalebi-2.jpg"><img src="images/jalebi-2.jpg" alt=""></button>
+            <button class="dc-thumb" data-src="images/jalebi-3.jpg"><img src="images/jalebi-3.jpg" alt=""></button>
+            <button class="dc-thumb" data-src="images/jalebi-4.jpg"><img src="images/jalebi-4.jpg" alt=""></button>
+            <button class="dc-thumb" data-src="images/jalebi-5.jpg"><img src="images/jalebi-5.jpg" alt=""></button>
+          </div>
+
+          <div class="dc-pill">
+            <span class="dc-pill-ico">📍</span>
+            <div>
+              <p class="dc-pill-eyebrow">POPULAR IN</p>
+              <p class="dc-pill-title">Sri Ganganagar</p>
+              <p class="dc-pill-sub">Morning Stalls &amp; Local Sweet Shops</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="dc-right">
+          <div class="dc-top-actions">
+            <button class="dc-icon-btn" aria-label="Wishlist">♡</button>
+            <button class="dc-icon-btn" id="detailClose" aria-label="Close">✕</button>
+          </div>
+
+          <span class="dc-tag">✦ SWEET LEGACY</span>
+          <h1 class="dc-title">Jalebi</h1>
+          <p class="dc-desc">Golden spirals of joy, made fresh in desi ghee and dipped in sugar syrup.</p>
+
+          <div class="dc-ratings">
+            <div class="dc-rating"><p>Sweetness</p><div class="stars" data-v="5"></div></div>
+            <div class="dc-rating"><p>Crunch</p><div class="stars" data-v="4"></div></div>
+            <div class="dc-rating"><p>Richness</p><div class="stars" data-v="4"></div></div>
+          </div>
+
+          <div class="dc-section">
+            <div class="dc-sec-head"><span class="dc-sec-ico">📖</span><h3>ABOUT</h3></div>
+            <p class="dc-sec-body">Jalebi is a traditional Indian sweet that holds a special place in our hearts and our mornings. Crispy on the outside, juicy on the inside — best enjoyed hot!</p>
+          </div>
+
+          <div class="dc-section">
+            <div class="dc-sec-head"><span class="dc-sec-ico">📍</span><h3>CITY CONNECTION</h3></div>
+            <p class="dc-sec-body">Jalebi is more than just a sweet in Sri Ganganagar — it's a part of our morning culture. Made possible by the region's <span class="gold">sugarcane farming and dairy heritage.</span></p>
+          </div>
+
+          <div class="dc-section">
+            <div class="dc-sec-head"><span class="dc-sec-ico">💡</span><h3>FUN FACT</h3></div>
+            <p class="dc-sec-body">Did you know? Jalebi was brought to India by Persian traders centuries ago and has since become a desi favorite!</p>
+          </div>
+
+          <div class="dc-section">
+            <div class="dc-sec-head"><span class="dc-sec-ico">🍴</span><h3>PERFECT WITH</h3></div>
+            <div class="dc-pairings">
+              <button class="dc-pair"><img src="images/jalebi-3.jpg" alt="">Rabri</button>
+              <button class="dc-pair"><img src="images/jalebi-5.jpg" alt="">Hot Milk</button>
+              <button class="dc-pair"><img src="images/jalebi-6.jpg" alt="">Masala Chai</button>
+            </div>
+          </div>
+
+          <div class="dc-quote">
+            <div>
+              <p class="dc-quote-title">❝ A Sweet Memory</p>
+              <p class="dc-quote-body">"Every wedding, every festival, every fair in Ganganagar feels incomplete without the smell of jalebi in the air."</p>
+            </div>
+            <svg viewBox="0 0 80 60" class="dc-sketch" fill="none" stroke="currentColor" stroke-width="0.8">
+              <path d="M5 50 L75 50"/><path d="M10 50 L10 30 L70 30 L70 50"/>
+              <path d="M10 30 L40 10 L70 30"/><path d="M20 50 L20 38 L35 38 L35 50"/>
+              <circle cx="50" cy="40" r="3"/><circle cx="58" cy="40" r="3"/>
+              <path d="M15 30 Q40 22 65 30" stroke-dasharray="2 2"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- bottom row -->
+      <div class="dc-bottom">
+        <div class="dc-meta">
+          <div class="dc-meta-item"><span class="dc-meta-ico">☀️</span><div><p>Best Time</p><p class="b">Early Morning</p></div></div>
+          <div class="dc-meta-item"><span class="dc-meta-ico">👥</span><div><p>Serves</p><p class="b">1-2 People</p></div></div>
+          <div class="dc-meta-item"><span class="dc-meta-ico">₹</span><div><p>Price Range</p><p class="b">₹20 - ₹40</p></div></div>
+        </div>
+
+        <div class="dc-explore">
+          <p class="dc-explore-head">✦ EXPLORE MORE FROM OUR CITY</p>
+          <div class="dc-chips">
+            <button class="dc-chip"><span>🌅</span><span><b>Morning Street</b><i>12 Items</i></span></button>
+            <button class="dc-chip"><span>🔥</span><span><b>Desi Classics</b><i>18 Items</i></span></button>
+            <button class="dc-chip"><span>🌶️</span><span><b>Spice Street</b><i>15 Items</i></span></button>
+            <button class="dc-chip is-active"><span>🍯</span><span><b>Sweet Legacy</b><i>20 Items</i></span></button>
+            <button class="dc-chip"><span>🌱</span><span><b>Farm to Plate</b><i>14 Items</i></span></button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
